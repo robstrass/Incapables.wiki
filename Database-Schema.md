@@ -1,5 +1,5 @@
 # Incapables Database Schema
-![](https://i.ibb.co/2qgNLbx/Incapables-Schema.png)
+![](https://i.ibb.co/XbYpVDy/Incapables-Schema.png)
 
 # `users`
 | column name | datatype | details |
