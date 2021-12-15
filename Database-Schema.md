@@ -7,7 +7,7 @@
 | id | integer | not null, primary key |
 | username | string | not null, unique |
 | email | string | not null, unique | 
-| hashedPassword | string | not null | 
+| hashed_password | string | not null | 
 | createdAt | datetime | not null | 
 | updatedAt | datetime | not null |
 
@@ -21,8 +21,8 @@
 | column name | datatype | details |
 |-|-|-|
 | id | integer | not null, primary key |
-| userId | integer | not null, foreign key | 
-| categoryId | integer | foreign key | 
+| user_id | integer | not null, foreign key | 
+| category_id | integer | foreign key | 
 | title | string | not null | 
 | content | text | not null | 
 | createdAt | datetime | not null | 
@@ -43,8 +43,8 @@
 | column name | datatype | details |
 |-|-|-|
 | id | integer | not null, primary key |
-| userId | integer | not null, foreign key | 
-| projectId | integer | not null, foreign key | 
+| user_id | integer | not null, foreign key | 
+| project_id | integer | not null, foreign key | 
 | content | string | not null |
 | createdAt | datetime | not null | 
 | updatedAt | datetime | not null |
