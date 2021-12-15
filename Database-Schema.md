@@ -1,5 +1,5 @@
 # Incapables Database Schema
-![](https://i.ibb.co/XbYpVDy/Incapables-Schema.png)
+![](https://i.ibb.co/RHFGw7Y/Incapables-Schema.png)
 
 # `users`
 | column name | datatype | details |
@@ -22,11 +22,20 @@
 |-|-|-|
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key | 
-| categoryId | integer | not null, foreign key | 
+| categoryId | integer | foreign key | 
 | title | string | not null | 
 | content | text | not null | 
-| image | string | |
-| videoUrl | string | |
+| createdAt | datetime | not null | 
+| updatedAt | datetime | not null |
+
+# `images`
+| column name | datatype | details |
+|-|-|-|
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key | 
+| project_id | integer | foreign key | 
+| image | string | not null | 
+| content | text | not null | 
 | createdAt | datetime | not null | 
 | updatedAt | datetime | not null |
 
